@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T20:43:35.255723+00:00",
-  "total": 17,
-  "new_count": 17,
+  "updated_at": "2026-12-05T20:23:06.662749+00:00",
+  "total": 14,
+  "new_count": 6,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -195,30 +195,6 @@
       ]
     },
     {
-      "id": "d565a358f74db770ed",
-      "source": "Himalayas",
-      "title": "Technical Support Engineer (m/f/d)",
-      "company": "Ververica GmbH",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/ververica-gmbh/jobs/technical-support-engineer-m-f-d-5698013170?utm_source=api",
-      "published": "2026-12-04T17:26:41+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 67,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Python, Suporte",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
       "id": "512bec3fb66480f5ca",
       "source": "Himalayas",
       "title": "Analista de Suporte a Aplicações e Integrações (Logística Marítima)",
@@ -236,30 +212,6 @@
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Competências: SQL, Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "951b3d1c331ccd09f0",
-      "source": "Himalayas",
-      "title": "Analista de Dados - Produtos | Híbrido (Joinville)",
-      "company": "PX.Center",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/px-center/jobs/analista-de-dados-produtos-hibrido-joinville?utm_source=api",
-      "published": "2026-12-03T12:23:30+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 67,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Python, Processos",
         "Anúncio recente"
       ],
       "negatives": [
@@ -291,23 +243,23 @@
       ]
     },
     {
-      "id": "db9e398a5a3fe471e4",
+      "id": "66ab350b4726a13e53",
       "source": "Himalayas",
-      "title": "Analista de Suporte Operacional - Prazo determinado",
-      "company": "Quero Passagem",
+      "title": "Analista de Suporte Técnico | Terça-Feira a Sábado",
+      "company": "INVENZI TECNOLOGIA LTDA.",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/quero-passagem/jobs/analista-de-suporte-operacional-prazo-determinado?utm_source=api",
-      "published": "2026-12-04T17:37:11+00:00",
+      "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-tecnico-terca-feira-a-sabado?utm_source=api",
+      "published": "2026-12-02T23:52:31+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 63,
+      "score": 67,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: Suporte, Processos",
+        "Competências: SQL, Suporte, Processos",
         "Anúncio recente"
       ],
       "negatives": [
@@ -370,30 +322,6 @@
       "location": "Global / remoto",
       "url": "https://himalayas.app/companies/cappta/jobs/analista-de-suporte-help?utm_source=api",
       "published": "2026-12-03T22:33:57+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 59,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: Suporte",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "5e5572a21f70639752",
-      "source": "Himalayas",
-      "title": "Analista de Suporte (Zendesk) - São Paulo/SP",
-      "company": "Gi Group",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/gigroup-com/jobs/analista-de-suporte-zendesk-sao-paulo-sp?utm_source=api",
-      "published": "2026-12-03T02:13:30+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,

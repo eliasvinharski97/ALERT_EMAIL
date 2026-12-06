@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T20:23:06.662749+00:00",
-  "total": 14,
-  "new_count": 6,
+  "updated_at": "2026-12-06T20:24:39.045550+00:00",
+  "total": 12,
+  "new_count": 0,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -123,30 +123,6 @@
       "negatives": []
     },
     {
-      "id": "473c67ec319b9b552b",
-      "source": "Himalayas",
-      "title": "Analista de Dados - Processo Seletivo Contínuo",
-      "company": "dti digital",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/dti-digital/jobs/analista-de-dados-processo-seletivo-continuo?utm_source=api",
-      "published": "2026-12-03T14:46:10+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 71,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Python, Excel",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
       "id": "e3a077c2906f23c573",
       "source": "Himalayas",
       "title": "Analista de Suporte N2",
@@ -226,30 +202,6 @@
       "location": "Global / remoto",
       "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-tecnico-domingo-a-quinta-feira?utm_source=api",
       "published": "2026-12-03T10:16:01+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 67,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "66ab350b4726a13e53",
-      "source": "Himalayas",
-      "title": "Analista de Suporte Técnico | Terça-Feira a Sábado",
-      "company": "INVENZI TECNOLOGIA LTDA.",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-tecnico-terca-feira-a-sabado?utm_source=api",
-      "published": "2026-12-02T23:52:31+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,

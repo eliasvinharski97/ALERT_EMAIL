@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T20:24:39.045550+00:00",
-  "total": 12,
-  "new_count": 0,
+  "updated_at": "2026-12-08T01:53:58.532657+00:00",
+  "total": 11,
+  "new_count": 1,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -147,30 +147,6 @@
       ]
     },
     {
-      "id": "8672be7b70d14d249d",
-      "source": "Himalayas",
-      "title": "Analista de Suporte a Produto | Terça-Feira a Sábado",
-      "company": "INVENZI TECNOLOGIA LTDA.",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-a-produto-terca-feira-a-sabado?utm_source=api",
-      "published": "2026-12-03T01:54:12+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 71,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Python, Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
       "id": "512bec3fb66480f5ca",
       "source": "Himalayas",
       "title": "Analista de Suporte a Aplicações e Integrações (Logística Marítima)",
@@ -243,23 +219,23 @@
       ]
     },
     {
-      "id": "6a68913e353c681fed",
+      "id": "338c39d1cc2341021a",
       "source": "Himalayas",
-      "title": "Analista de Suporte em Software - Contabilidade Pública - Home Office",
-      "company": "IPM",
+      "title": "Analista de Suporte ao Cliente - ALCANCE - Núcleo do Desenvolvimento Humano",
+      "company": "Alcance - Núcleo de Desenvolvimento Humano",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/ipm/jobs/analista-de-suporte-em-software-contabilidade-publica-home-office?utm_source=api",
-      "published": "2026-12-03T01:28:17+00:00",
+      "url": "https://himalayas.app/companies/alcance-nucleo-de-desenvolvimento-humano/jobs/analista-de-suporte-ao-cliente-alcance-nucleo-do-desenvolvimento-humano?utm_source=api",
+      "published": "2026-12-07T04:46:32+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 63,
+      "score": 59,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: Suporte, Processos",
+        "Competências: Suporte",
         "Anúncio recente"
       ],
       "negatives": [

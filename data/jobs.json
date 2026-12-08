@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T01:53:58.532657+00:00",
-  "total": 11,
+  "updated_at": "2026-12-08T23:29:38.899217+00:00",
+  "total": 12,
   "new_count": 1,
   "sources": [
     "Himalayas",
@@ -121,6 +121,30 @@
         "Anúncio recente"
       ],
       "negatives": []
+    },
+    {
+      "id": "0ed1700e55ec811324",
+      "source": "Himalayas",
+      "title": "ANALISTA DE BI",
+      "company": "Inspin",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/inspin/jobs/analista-de-bi?utm_source=api",
+      "published": "2026-12-08T05:38:46+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 75,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Power BI, Python, Excel, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
     },
     {
       "id": "e3a077c2906f23c573",

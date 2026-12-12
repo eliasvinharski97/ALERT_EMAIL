@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T05:48:44.978114+00:00",
+  "updated_at": "2026-12-12T05:47:03.496113+00:00",
   "total": 11,
-  "new_count": 1,
+  "new_count": 3,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -77,6 +77,29 @@
       "negatives": []
     },
     {
+      "id": "a882003c44608fb377",
+      "source": "Himalayas",
+      "title": "Funcional de Sistemas - Estágio",
+      "company": "V360",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/v360/jobs/funcional-de-sistemas-estagio?utm_source=api",
+      "published": "2026-12-11T20:16:56+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 79,
+      "category": "Trainee",
+      "positives": [
+        "Cargo relacionado a Trainee",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: SQL, Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
       "id": "2c9f6407848db7955c",
       "source": "Himalayas",
       "title": "Analista de Suporte Técnico Júnior (CFTV)",
@@ -88,35 +111,34 @@
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 76,
+      "score": 71,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
-        "Competências: Suporte",
-        "Anúncio recente"
+        "Competências: Suporte"
       ],
       "negatives": []
     },
     {
-      "id": "f4c3567394b2c0fab8",
+      "id": "a779e76787ff118eb4",
       "source": "Himalayas",
-      "title": "Mid Level Data Analyst",
-      "company": "AB InBev",
+      "title": "Analista de Dados II",
+      "company": "Grupo RBS",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/ab-inbev/jobs/mid-level-data-analyst?utm_source=api",
-      "published": "2026-12-11T04:20:52+00:00",
+      "url": "https://himalayas.app/companies/grupo-rbs/jobs/analista-de-dados-ii?utm_source=api",
+      "published": "2026-12-12T04:06:15+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 75,
+      "score": 67,
       "category": "Dados e BI",
       "positives": [
         "Cargo relacionado a Dados e BI",
         "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Python, Suporte, Dashboards",
+        "Competências: SQL, Python, Excel",
         "Anúncio recente"
       ],
       "negatives": [
@@ -124,13 +146,13 @@
       ]
     },
     {
-      "id": "001bdabbc5d337b284",
+      "id": "d962b30985810442e8",
       "source": "Himalayas",
-      "title": "Analista de Suporte Técnico | Domingo a Quinta-Feira",
-      "company": "INVENZI TECNOLOGIA LTDA.",
+      "title": "Analista de Sistemas",
+      "company": "Jump",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-tecnico-domingo-a-quinta-feira?utm_source=api",
-      "published": "2026-12-03T10:16:01+00:00",
+      "url": "https://himalayas.app/companies/jump/jobs/analista-de-sistemas?utm_source=api",
+      "published": "2026-12-12T01:17:07+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
@@ -140,7 +162,7 @@
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: SQL, Suporte, Processos",
+        "Competências: SQL, Python, Processos",
         "Anúncio recente"
       ],
       "negatives": [
@@ -172,24 +194,23 @@
       ]
     },
     {
-      "id": "9f260e92b87b5bbb08",
+      "id": "001bdabbc5d337b284",
       "source": "Himalayas",
-      "title": "Analista Administrativo de Operações",
-      "company": "Cushman & Wakefield",
+      "title": "Analista de Suporte Técnico | Domingo a Quinta-Feira",
+      "company": "INVENZI TECNOLOGIA LTDA.",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/cushman-wakefield/jobs/analista-administrativo-de-operacoes?utm_source=api",
-      "published": "2026-12-03T22:52:22+00:00",
+      "url": "https://himalayas.app/companies/invenzi-tecnologia-ltda/jobs/analista-de-suporte-tecnico-domingo-a-quinta-feira?utm_source=api",
+      "published": "2026-12-03T10:16:01+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 63,
-      "category": "Operações e Administração",
+      "score": 62,
+      "category": "TI e Suporte",
       "positives": [
-        "Cargo relacionado a Operações e Administração",
+        "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: Suporte, Processos",
-        "Anúncio recente"
+        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": [
         "Senioridade não confirmada"
@@ -227,30 +248,6 @@
       "location": "Global / remoto",
       "url": "https://himalayas.app/companies/alcance-nucleo-de-desenvolvimento-humano/jobs/analista-de-suporte-ao-cliente-alcance-nucleo-do-desenvolvimento-humano?utm_source=api",
       "published": "2026-12-07T04:46:32+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 59,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: Suporte",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "dc1d680d9c8ba6e0af",
-      "source": "Himalayas",
-      "title": "Analista de Suporte | Help",
-      "company": "Cappta",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/cappta/jobs/analista-de-suporte-help?utm_source=api",
-      "published": "2026-12-03T22:33:57+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,

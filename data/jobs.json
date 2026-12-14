@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T04:20:05.703543+00:00",
-  "total": 11,
-  "new_count": 2,
+  "updated_at": "2026-12-14T03:44:33.122481+00:00",
+  "total": 10,
+  "new_count": 0,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -117,31 +117,6 @@
         "Competências: Suporte"
       ],
       "negatives": []
-    },
-    {
-      "id": "3fafca14f7c5edb4cd",
-      "source": "Himalayas",
-      "title": "JR. TECHNICAL OPERATIONS ANALYST",
-      "company": "Toolbox OTT",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/toolbox-ott/jobs/jr-technical-operations-analyst?utm_source=api",
-      "published": "2026-12-12T19:49:39+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 69,
-      "category": "Operações e Administração",
-      "positives": [
-        "Cargo relacionado a Operações e Administração",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Python, Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Pode exigir inglês avançado"
-      ]
     },
     {
       "id": "a779e76787ff118eb4",

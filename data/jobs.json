@@ -1,34 +1,12 @@
 {
-  "updated_at": "2026-12-14T03:44:33.122481+00:00",
-  "total": 10,
-  "new_count": 0,
+  "updated_at": "2026-12-15T09:59:54.782831+00:00",
+  "total": 13,
+  "new_count": 2,
   "sources": [
     "Himalayas",
     "Remotive"
   ],
   "jobs": [
-    {
-      "id": "e26c32b3ec5ffc1fa3",
-      "source": "Himalayas",
-      "title": "Analista de Suporte ao Cliente - Júnior",
-      "company": "Mereo Fiber",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/mereo-fiber/jobs/analista-de-suporte-ao-cliente-junior?utm_source=api",
-      "published": "2026-12-04T16:19:55+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 83,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Excel, Suporte, Processos, Dashboards"
-      ],
-      "negatives": []
-    },
     {
       "id": "a882003c44608fb377",
       "source": "Himalayas",
@@ -75,48 +53,95 @@
       "negatives": []
     },
     {
-      "id": "a286e065efc40d9c7d",
+      "id": "0192c7863ee5a3c868",
       "source": "Himalayas",
-      "title": "Analista de Suporte ao Cliente Junior",
-      "company": "Lastlink",
+      "title": "Analista de Suporte Sistemas Junior",
+      "company": "Nexdom Healthtech",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/lastlink/jobs/analista-de-suporte-ao-cliente-junior?utm_source=api",
-      "published": "2026-12-04T10:34:07+00:00",
+      "url": "https://himalayas.app/companies/nexdom-healthtech/jobs/analista-de-suporte-sistemas-junior?utm_source=api",
+      "published": "2026-11-20T09:32:30+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 75,
+      "score": 79,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
-        "Competências: Suporte, Processos"
+        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": []
     },
     {
-      "id": "2c9f6407848db7955c",
+      "id": "8322ae8f9f99010e99",
       "source": "Himalayas",
-      "title": "Analista de Suporte Técnico Júnior (CFTV)",
-      "company": "Carbigdata",
+      "title": "Analista de Suporte Técnico | Junior (PEOP-13904) [Afirmativa PCD]",
+      "company": "Sensedia",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/carbigdata/jobs/analista-de-suporte-tecnico-junior-cftv?utm_source=api",
-      "published": "2026-12-04T05:03:36+00:00",
+      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-tecnico-junior-peop-13904-afirmativa-pcd?utm_source=api",
+      "published": "2026-11-19T21:18:45+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 71,
+      "score": 79,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
-        "Competências: Suporte"
+        "Competências: Python, Suporte, Processos"
       ],
       "negatives": []
+    },
+    {
+      "id": "0740bc159133719ad3",
+      "source": "Himalayas",
+      "title": "Analista de Suporte | Junior -  LATAM (14005)",
+      "company": "Sensedia",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-latam-14005?utm_source=api",
+      "published": "2026-11-19T15:34:44+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 79,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Python, Suporte, Processos"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "3fafca14f7c5edb4cd",
+      "source": "Himalayas",
+      "title": "JR. TECHNICAL OPERATIONS ANALYST",
+      "company": "Toolbox OTT",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/toolbox-ott/jobs/jr-technical-operations-analyst?utm_source=api",
+      "published": "2026-12-12T19:49:39+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 69,
+      "category": "Operações e Administração",
+      "positives": [
+        "Cargo relacionado a Operações e Administração",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Python, Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Pode exigir inglês avançado"
+      ]
     },
     {
       "id": "a779e76787ff118eb4",
@@ -143,6 +168,31 @@
       ]
     },
     {
+      "id": "29a659f26e91a55ba6",
+      "source": "Himalayas",
+      "title": "JR. STREAMING OPERATIONS ANALYST-REMOTE",
+      "company": "Toolbox OTT",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/toolbox-ott/jobs/jr-streaming-operations-analyst-remote?utm_source=api",
+      "published": "2026-12-12T10:08:34+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 65,
+      "category": "Operações e Administração",
+      "positives": [
+        "Cargo relacionado a Operações e Administração",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Pode exigir inglês avançado"
+      ]
+    },
+    {
       "id": "31f8ea20ed4afc293f",
       "source": "Himalayas",
       "title": "Analista de Suporte e Sucesso do Aluno | Infoprodutos",
@@ -161,6 +211,29 @@
         "Brasil explicitamente incluído",
         "Competências: Suporte, Processos",
         "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
+      "id": "73badaaeaf2aa50b8f",
+      "source": "Himalayas",
+      "title": "Analista de Sistemas",
+      "company": "Unifique",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/unifique/jobs/analista-de-sistemas-2629993167?utm_source=api",
+      "published": "2026-12-03T08:41:31+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 62,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": [
         "Senioridade não confirmada"
@@ -215,24 +288,23 @@
       ]
     },
     {
-      "id": "338c39d1cc2341021a",
+      "id": "6a68913e353c681fed",
       "source": "Himalayas",
-      "title": "Analista de Suporte ao Cliente - ALCANCE - Núcleo do Desenvolvimento Humano",
-      "company": "Alcance - Núcleo de Desenvolvimento Humano",
+      "title": "Analista de Suporte em Software - Contabilidade Pública - Home Office",
+      "company": "IPM",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/alcance-nucleo-de-desenvolvimento-humano/jobs/analista-de-suporte-ao-cliente-alcance-nucleo-do-desenvolvimento-humano?utm_source=api",
-      "published": "2026-12-07T04:46:32+00:00",
+      "url": "https://himalayas.app/companies/ipm/jobs/analista-de-suporte-em-software-contabilidade-publica-home-office?utm_source=api",
+      "published": "2026-12-03T01:28:17+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 59,
+      "score": 58,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: Suporte",
-        "Anúncio recente"
+        "Competências: Suporte, Processos"
       ],
       "negatives": [
         "Senioridade não confirmada"

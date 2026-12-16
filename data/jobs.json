@@ -1,12 +1,35 @@
 {
-  "updated_at": "2026-12-16T05:53:30.092755+00:00",
+  "updated_at": "2026-12-16T20:59:54.393379+00:00",
   "total": 12,
-  "new_count": 0,
+  "new_count": 1,
   "sources": [
     "Himalayas",
     "Remotive"
   ],
   "jobs": [
+    {
+      "id": "6037ef5b99c638fcd1",
+      "source": "Himalayas",
+      "title": "Analista de Suporte | Júnior (14108)",
+      "company": "Sensedia",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-14108?utm_source=api",
+      "published": "2026-12-16T19:13:49+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 84,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Python, Suporte, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
     {
       "id": "a882003c44608fb377",
       "source": "Himalayas",
@@ -27,28 +50,6 @@
         "Nível inicial/júnior",
         "Competências: SQL, Suporte, Processos",
         "Anúncio recente"
-      ],
-      "negatives": []
-    },
-    {
-      "id": "e78b0e80da0458ed72",
-      "source": "Himalayas",
-      "title": "Analista de Suporte Jr - Agência de Marketing",
-      "company": "EMPREGGA",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/empregga/jobs/analista-de-suporte-jr-agencia-de-marketing?utm_source=api",
-      "published": "2026-12-04T10:14:51+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 79,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Excel, Suporte, Processos"
       ],
       "negatives": []
     },
@@ -119,6 +120,29 @@
       "negatives": []
     },
     {
+      "id": "efc26485bc3624ec54",
+      "source": "Himalayas",
+      "title": "Analista de Dados – Produtos e Estratégia Comercial",
+      "company": "Viacerta Financeira",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/viacerta-financeira/jobs/analista-de-dados-produtos-e-estrategia-comercial?utm_source=api",
+      "published": "2026-11-27T23:39:47+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 70,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Power BI, Python, Excel, Dashboards"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
       "id": "a779e76787ff118eb4",
       "source": "Himalayas",
       "title": "Analista de Dados II",
@@ -161,29 +185,6 @@
         "Brasil explicitamente incluído",
         "Competências: Suporte, Processos",
         "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "512bec3fb66480f5ca",
-      "source": "Himalayas",
-      "title": "Analista de Suporte a Aplicações e Integrações (Logística Marítima)",
-      "company": "Pantheon",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/pantheon/jobs/analista-de-suporte-a-aplicacoes-e-integracoes-logistica-maritima?utm_source=api",
-      "published": "2026-12-03T16:37:34+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 62,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": [
         "Senioridade não confirmada"

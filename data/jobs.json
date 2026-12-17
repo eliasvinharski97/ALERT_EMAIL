@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T20:59:54.393379+00:00",
-  "total": 12,
+  "updated_at": "2026-12-17T17:54:16.494902+00:00",
+  "total": 13,
   "new_count": 1,
   "sources": [
     "Himalayas",
@@ -50,6 +50,28 @@
         "Nível inicial/júnior",
         "Competências: SQL, Suporte, Processos",
         "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "6c582e4e6f42e53a8b",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Júnior – SCCM e Intune",
+      "company": "TIVIT",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/tivit/jobs/analista-de-suporte-junior-sccm-e-intune?utm_source=api",
+      "published": "2026-12-03T07:26:51+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 79,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos, Dashboards"
       ],
       "negatives": []
     },
@@ -120,23 +142,24 @@
       "negatives": []
     },
     {
-      "id": "efc26485bc3624ec54",
+      "id": "10706d82c86a6e42ff",
       "source": "Himalayas",
-      "title": "Analista de Dados – Produtos e Estratégia Comercial",
-      "company": "Viacerta Financeira",
+      "title": "1218 - Data Analyst",
+      "company": "GoFasti",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/viacerta-financeira/jobs/analista-de-dados-produtos-e-estrategia-comercial?utm_source=api",
-      "published": "2026-11-27T23:39:47+00:00",
+      "url": "https://himalayas.app/companies/gofasti/jobs/1218-data-analyst?utm_source=api",
+      "published": "2026-12-17T04:59:04+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 70,
+      "score": 67,
       "category": "Dados e BI",
       "positives": [
         "Cargo relacionado a Dados e BI",
         "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Python, Excel, Dashboards"
+        "Competências: SQL, Python, Processos",
+        "Anúncio recente"
       ],
       "negatives": [
         "Senioridade não confirmada"
@@ -191,6 +214,29 @@
       ]
     },
     {
+      "id": "512bec3fb66480f5ca",
+      "source": "Himalayas",
+      "title": "Analista de Suporte a Aplicações e Integrações (Logística Marítima)",
+      "company": "Pantheon",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/pantheon/jobs/analista-de-suporte-a-aplicacoes-e-integracoes-logistica-maritima?utm_source=api",
+      "published": "2026-12-03T16:37:34+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 62,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Suporte, Processos"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
       "id": "73badaaeaf2aa50b8f",
       "source": "Himalayas",
       "title": "Analista de Sistemas",
@@ -208,30 +254,6 @@
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Competências: SQL, Suporte, Processos"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "80387d29a370967fc0",
-      "source": "Himalayas",
-      "title": "Analista de Suporte",
-      "company": "Gaudium",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/gaudium/jobs/analista-de-suporte?utm_source=api",
-      "published": "2026-12-13T01:49:53+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 59,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: Suporte",
-        "Anúncio recente"
       ],
       "negatives": [
         "Senioridade não confirmada"

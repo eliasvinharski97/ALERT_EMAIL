@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T17:40:19.148053+00:00",
-  "total": 10,
-  "new_count": 0,
+  "updated_at": "2026-12-19T16:57:20.633643+00:00",
+  "total": 12,
+  "new_count": 1,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -120,6 +120,30 @@
       "negatives": []
     },
     {
+      "id": "902189c993bab288e3",
+      "source": "Himalayas",
+      "title": "Analista de BI – Gestão e Curadoria de Dashboards",
+      "company": "FCamara",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/fcamara/jobs/analista-de-bi-gestao-e-curadoria-de-dashboards?utm_source=api",
+      "published": "2026-12-18T19:56:43+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 67,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Power BI, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
       "id": "a779e76787ff118eb4",
       "source": "Himalayas",
       "title": "Analista de Dados II",
@@ -220,6 +244,29 @@
       "location": "Global / remoto",
       "url": "https://himalayas.app/companies/ipm/jobs/analista-de-suporte-em-software-contabilidade-publica-home-office?utm_source=api",
       "published": "2026-12-03T01:28:17+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 58,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: Suporte, Processos"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
+      "id": "cba2e1a5c7eeb1bc6a",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Protheus",
+      "company": "Logithink",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/logithink/jobs/analista-de-suporte-protheus?utm_source=api",
+      "published": "2026-11-19T16:59:37+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,

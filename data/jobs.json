@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T17:15:02.497755+00:00",
-  "total": 12,
-  "new_count": 2,
+  "updated_at": "2026-12-21T21:01:15.758397+00:00",
+  "total": 11,
+  "new_count": 1,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -97,6 +97,29 @@
       "negatives": []
     },
     {
+      "id": "087502cb48ece1d96b",
+      "source": "Himalayas",
+      "title": "Estágio em Suporte",
+      "company": "V360",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/v360/jobs/estagio-em-suporte?utm_source=api",
+      "published": "2026-12-20T19:12:35+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 75,
+      "category": "Trainee",
+      "positives": [
+        "Cargo relacionado a Trainee",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
       "id": "a882003c44608fb377",
       "source": "Himalayas",
       "title": "Funcional de Sistemas - Estágio",
@@ -117,53 +140,6 @@
         "Competências: SQL, Suporte, Processos"
       ],
       "negatives": []
-    },
-    {
-      "id": "d9e659fa9c3b8d239b",
-      "source": "Himalayas",
-      "title": "FBS Data Analyst",
-      "company": "Capgemini Technology Services",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/capgemini-technology-services/jobs/fbs-data-analyst?utm_source=api",
-      "published": "2026-12-20T10:38:08+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 71,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Python, Excel, Suporte",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "efc26485bc3624ec54",
-      "source": "Himalayas",
-      "title": "Analista de Dados – Produtos e Estratégia Comercial",
-      "company": "Viacerta Financeira",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/viacerta-financeira/jobs/analista-de-dados-produtos-e-estrategia-comercial?utm_source=api",
-      "published": "2026-11-27T23:39:47+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 70,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Python, Excel, Dashboards"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
     },
     {
       "id": "35905bea2db3ef8c49",

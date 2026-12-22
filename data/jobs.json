@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T21:01:15.758397+00:00",
-  "total": 11,
-  "new_count": 1,
+  "updated_at": "2026-12-22T19:14:38.999555+00:00",
+  "total": 12,
+  "new_count": 2,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -26,6 +26,52 @@
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
         "Competências: Python, Suporte, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "983b6846ab80f0c2f8",
+      "source": "Himalayas",
+      "title": "Junior Support Analyst | Customer Service",
+      "company": "TownSq",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/townsq/jobs/junior-support-analyst-customer-service-6537526480?utm_source=api",
+      "published": "2026-12-22T12:20:23+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 80,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "626d59f6897b26fe10",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Junior",
+      "company": "V360",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/v360/jobs/analista-de-suporte-junior?utm_source=api",
+      "published": "2026-12-22T05:05:37+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 80,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos",
         "Anúncio recente"
       ],
       "negatives": []
@@ -97,29 +143,6 @@
       "negatives": []
     },
     {
-      "id": "087502cb48ece1d96b",
-      "source": "Himalayas",
-      "title": "Estágio em Suporte",
-      "company": "V360",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/v360/jobs/estagio-em-suporte?utm_source=api",
-      "published": "2026-12-20T19:12:35+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 75,
-      "category": "Trainee",
-      "positives": [
-        "Cargo relacionado a Trainee",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": []
-    },
-    {
       "id": "a882003c44608fb377",
       "source": "Himalayas",
       "title": "Funcional de Sistemas - Estágio",
@@ -140,6 +163,29 @@
         "Competências: SQL, Suporte, Processos"
       ],
       "negatives": []
+    },
+    {
+      "id": "efc26485bc3624ec54",
+      "source": "Himalayas",
+      "title": "Analista de Dados – Produtos e Estratégia Comercial",
+      "company": "Viacerta Financeira",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/viacerta-financeira/jobs/analista-de-dados-produtos-e-estrategia-comercial?utm_source=api",
+      "published": "2026-11-27T23:39:47+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 70,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Power BI, Python, Excel, Dashboards"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
     },
     {
       "id": "35905bea2db3ef8c49",
@@ -219,29 +265,6 @@
       "location": "Global / remoto",
       "url": "https://himalayas.app/companies/green-rh/jobs/analista-de-suporte-e-sucesso-do-aluno-infoprodutos?utm_source=api",
       "published": "2026-12-09T21:45:19+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 58,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: Suporte, Processos"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "6a68913e353c681fed",
-      "source": "Himalayas",
-      "title": "Analista de Suporte em Software - Contabilidade Pública - Home Office",
-      "company": "IPM",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/ipm/jobs/analista-de-suporte-em-software-contabilidade-publica-home-office?utm_source=api",
-      "published": "2026-12-03T01:28:17+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,

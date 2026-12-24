@@ -1,12 +1,58 @@
 {
-  "updated_at": "2026-12-23T18:57:20.653269+00:00",
-  "total": 14,
-  "new_count": 2,
+  "updated_at": "2026-12-24T18:40:55.693501+00:00",
+  "total": 12,
+  "new_count": 3,
   "sources": [
     "Himalayas",
     "Remotive"
   ],
   "jobs": [
+    {
+      "id": "e07430a65730a9f4e2",
+      "source": "Himalayas",
+      "title": "Analista de Suporte JR - Agendamento",
+      "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-agendamento?utm_source=api",
+      "published": "2026-12-24T07:33:05+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 88,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Excel, Suporte, Processos, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "134926dc1720562e46",
+      "source": "Himalayas",
+      "title": "Analista de Suporte JR - Validação",
+      "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/maxtrack-tecnologia-e-servicos-ltda/jobs/analista-de-suporte-jr-validacao?utm_source=api",
+      "published": "2026-12-24T07:33:54+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 84,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Excel, Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
     {
       "id": "6037ef5b99c638fcd1",
       "source": "Himalayas",
@@ -50,52 +96,6 @@
         "Nível inicial/júnior",
         "Competências: Suporte, Processos",
         "Anúncio recente"
-      ],
-      "negatives": []
-    },
-    {
-      "id": "2c40eb78e921ca48d4",
-      "source": "Himalayas",
-      "title": "#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting",
-      "company": "Lifted (an Upwork Company)",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/147305-data-analyst-sql-snowflake-and-dashboard-reporting?utm_source=api",
-      "published": "2026-12-23T09:35:45+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 79,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Excel, Suporte, Processos, Dashboards",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "0192c7863ee5a3c868",
-      "source": "Himalayas",
-      "title": "Analista de Suporte Sistemas Junior",
-      "company": "Nexdom Healthtech",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/nexdom-healthtech/jobs/analista-de-suporte-sistemas-junior?utm_source=api",
-      "published": "2026-11-20T09:32:30+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 79,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": []
     },
@@ -166,50 +166,27 @@
       "negatives": []
     },
     {
-      "id": "efc26485bc3624ec54",
+      "id": "e67c1a49dd5643a7bf",
       "source": "Himalayas",
-      "title": "Analista de Dados – Produtos e Estratégia Comercial",
-      "company": "Viacerta Financeira",
+      "title": "Analista de Suporte Técnico Trainee",
+      "company": "7COMm",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/viacerta-financeira/jobs/analista-de-dados-produtos-e-estrategia-comercial?utm_source=api",
-      "published": "2026-11-27T23:39:47+00:00",
+      "url": "https://himalayas.app/companies/7comm/jobs/analista-de-suporte-tecnico-trainee?utm_source=api",
+      "published": "2026-12-24T11:02:12+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 70,
-      "category": "Dados e BI",
+      "score": 72,
+      "category": "TI e Suporte",
       "positives": [
-        "Cargo relacionado a Dados e BI",
+        "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: SQL, Power BI, Python, Excel, Dashboards"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
-      "id": "3fa17ef84a5ab2ded2",
-      "source": "Himalayas",
-      "title": "BigData Data Analyst Specialist | Remote",
-      "company": "AIR",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/aircompany/jobs/bigdata-data-analyst-specialist-remote?utm_source=api",
-      "published": "2026-12-23T10:05:38+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 67,
-      "category": "Dados e BI",
-      "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Brasil explicitamente incluído",
-        "Competências: Power BI, Python, Dashboards",
+        "Nível inicial/júnior",
         "Anúncio recente"
       ],
       "negatives": [
-        "Senioridade não confirmada"
+        "Poucas competências localizadas no anúncio"
       ]
     },
     {
@@ -260,29 +237,6 @@
       ]
     },
     {
-      "id": "73badaaeaf2aa50b8f",
-      "source": "Himalayas",
-      "title": "Analista de Sistemas",
-      "company": "Unifique",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/unifique/jobs/analista-de-sistemas-2629993167?utm_source=api",
-      "published": "2026-12-03T08:41:31+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 62,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Suporte, Processos"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
-    },
-    {
       "id": "31f8ea20ed4afc293f",
       "source": "Himalayas",
       "title": "Analista de Suporte e Sucesso do Aluno | Infoprodutos",
@@ -306,21 +260,21 @@
       ]
     },
     {
-      "id": "6a68913e353c681fed",
+      "id": "9f260e92b87b5bbb08",
       "source": "Himalayas",
-      "title": "Analista de Suporte em Software - Contabilidade Pública - Home Office",
-      "company": "IPM",
+      "title": "Analista Administrativo de Operações",
+      "company": "Cushman & Wakefield",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/ipm/jobs/analista-de-suporte-em-software-contabilidade-publica-home-office?utm_source=api",
-      "published": "2026-12-03T01:28:17+00:00",
+      "url": "https://himalayas.app/companies/cushman-wakefield/jobs/analista-administrativo-de-operacoes?utm_source=api",
+      "published": "2026-12-03T22:52:22+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
       "score": 58,
-      "category": "TI e Suporte",
+      "category": "Operações e Administração",
       "positives": [
-        "Cargo relacionado a TI e Suporte",
+        "Cargo relacionado a Operações e Administração",
         "Brasil explicitamente incluído",
         "Competências: Suporte, Processos"
       ],

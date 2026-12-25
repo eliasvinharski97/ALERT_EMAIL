@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T18:40:55.693501+00:00",
+  "updated_at": "2026-12-25T18:40:23.809615+00:00",
   "total": 12,
-  "new_count": 3,
+  "new_count": 2,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -54,24 +54,24 @@
       "negatives": []
     },
     {
-      "id": "6037ef5b99c638fcd1",
+      "id": "ed2db451fa286ba3fd",
       "source": "Himalayas",
-      "title": "Analista de Suporte | Júnior (14108)",
-      "company": "Sensedia",
+      "title": "Analista de Suporte Field Service Junior",
+      "company": "Grupo Tellescom",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-14108?utm_source=api",
-      "published": "2026-12-16T19:13:49+00:00",
+      "url": "https://himalayas.app/companies/grupo-tellescom/jobs/analista-de-suporte-field-service-junior?utm_source=api",
+      "published": "2026-12-25T15:48:44+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 84,
+      "score": 80,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
-        "Competências: Python, Suporte, Dashboards",
+        "Competências: Excel, Suporte",
         "Anúncio recente"
       ],
       "negatives": []
@@ -100,13 +100,13 @@
       "negatives": []
     },
     {
-      "id": "8322ae8f9f99010e99",
+      "id": "6037ef5b99c638fcd1",
       "source": "Himalayas",
-      "title": "Analista de Suporte Técnico | Junior (PEOP-13904) [Afirmativa PCD]",
+      "title": "Analista de Suporte | Júnior (14108)",
       "company": "Sensedia",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-tecnico-junior-peop-13904-afirmativa-pcd?utm_source=api",
-      "published": "2026-11-19T21:18:45+00:00",
+      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-14108?utm_source=api",
+      "published": "2026-12-16T19:13:49+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
@@ -117,29 +117,7 @@
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
-        "Competências: Python, Suporte, Processos"
-      ],
-      "negatives": []
-    },
-    {
-      "id": "0740bc159133719ad3",
-      "source": "Himalayas",
-      "title": "Analista de Suporte | Junior -  LATAM (14005)",
-      "company": "Sensedia",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-latam-14005?utm_source=api",
-      "published": "2026-11-19T15:34:44+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 79,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Python, Suporte, Processos"
+        "Competências: Python, Suporte, Dashboards"
       ],
       "negatives": []
     },
@@ -187,6 +165,30 @@
       ],
       "negatives": [
         "Poucas competências localizadas no anúncio"
+      ]
+    },
+    {
+      "id": "7815f2deaf9254ebc2",
+      "source": "Himalayas",
+      "title": "Pessoa Analista de Suporte de Infraestrutura de TI - Suporte N1  (Remoto)  - Afi",
+      "company": "Starian",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/starian/jobs/pessoa-analista-de-suporte-de-infraestrutura-de-ti-suporte-n1-remoto-afi?utm_source=api",
+      "published": "2026-12-25T11:15:05+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 67,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: Power BI, Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T18:40:23.809615+00:00",
-  "total": 12,
-  "new_count": 2,
+  "updated_at": "2026-12-26T17:38:10.791249+00:00",
+  "total": 13,
+  "new_count": 1,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -165,6 +165,30 @@
       ],
       "negatives": [
         "Poucas competências localizadas no anúncio"
+      ]
+    },
+    {
+      "id": "718996b1b6a14718fb",
+      "source": "Himalayas",
+      "title": "Data analyst",
+      "company": "SEARADAR",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
+      "published": "2026-12-26T00:33:32+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Sem restrição geográfica informada; conferir anúncio",
+      "score": 67,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Sem restrição geográfica informada; conferir anúncio",
+        "Competências: SQL, Python, Excel",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
       ]
     },
     {

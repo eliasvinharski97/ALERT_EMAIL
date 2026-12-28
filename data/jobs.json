@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:00:00.587944+00:00",
+  "updated_at": "2026-12-28T22:21:07.825749+00:00",
   "total": 13,
   "new_count": 0,
   "sources": [
@@ -227,13 +227,12 @@
       "remote": true,
       "location_allowed": true,
       "location_reason": "Brasil explicitamente incluído",
-      "score": 67,
+      "score": 62,
       "category": "TI e Suporte",
       "positives": [
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
-        "Competências: SQL, Suporte, Processos",
-        "Anúncio recente"
+        "Competências: SQL, Suporte, Processos"
       ],
       "negatives": [
         "Senioridade não confirmada"

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T22:21:07.825749+00:00",
-  "total": 13,
-  "new_count": 0,
+  "updated_at": "2026-12-29T19:53:48.929882+00:00",
+  "total": 15,
+  "new_count": 3,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -168,27 +168,27 @@
       ]
     },
     {
-      "id": "718996b1b6a14718fb",
+      "id": "a18404ea093ab7256d",
       "source": "Himalayas",
-      "title": "Data analyst",
-      "company": "SEARADAR",
+      "title": "Estágio em Consultoria Técnica",
+      "company": "Grupo TecnoSpeed 💙",
       "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api",
-      "published": "2026-12-26T00:33:32+00:00",
+      "url": "https://himalayas.app/companies/grupo-tecnospeed/jobs/estagio-em-consultoria-tecnica?utm_source=api",
+      "published": "2026-12-29T15:48:32+00:00",
       "salary": "",
       "remote": true,
       "location_allowed": true,
-      "location_reason": "Sem restrição geográfica informada; conferir anúncio",
+      "location_reason": "Brasil explicitamente incluído",
       "score": 67,
-      "category": "Dados e BI",
+      "category": "Trainee",
       "positives": [
-        "Cargo relacionado a Dados e BI",
-        "Sem restrição geográfica informada; conferir anúncio",
-        "Competências: SQL, Python, Excel",
+        "Cargo relacionado a Trainee",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
         "Anúncio recente"
       ],
       "negatives": [
-        "Senioridade não confirmada"
+        "Poucas competências localizadas no anúncio"
       ]
     },
     {
@@ -209,6 +209,30 @@
         "Cargo relacionado a TI e Suporte",
         "Brasil explicitamente incluído",
         "Competências: Power BI, Suporte, Processos",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
+      "id": "f6a33055b179eea4dd",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Técnico (N1)",
+      "company": "PERSEUS TECNOLOGIA DA INFORMACAO S.A.",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/perseus-tecnologia-da-informacao-s-a/jobs/analista-de-suporte-tecnico-n1?utm_source=api",
+      "published": "2026-12-29T17:39:36+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 63,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: Suporte, Processos",
         "Anúncio recente"
       ],
       "negatives": [
@@ -305,6 +329,31 @@
       ],
       "negatives": [
         "Senioridade não confirmada"
+      ]
+    },
+    {
+      "id": "b45e749a4db0d55639",
+      "source": "Himalayas",
+      "title": "DATA ANALYST",
+      "company": "VEC",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/vec/jobs/data-analyst?utm_source=api",
+      "published": "2026-12-29T10:12:59+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 56,
+      "category": "Dados e BI",
+      "positives": [
+        "Cargo relacionado a Dados e BI",
+        "Brasil explicitamente incluído",
+        "Competências: SQL, Power BI, Excel, Suporte",
+        "Anúncio recente"
+      ],
+      "negatives": [
+        "Senioridade não confirmada",
+        "Pode exigir inglês avançado"
       ]
     }
   ]

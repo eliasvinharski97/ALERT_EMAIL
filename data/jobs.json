@@ -1,12 +1,35 @@
 {
-  "updated_at": "2026-12-30T23:36:17.785787+00:00",
-  "total": 13,
-  "new_count": 1,
+  "updated_at": "2026-12-31T19:47:53.916906+00:00",
+  "total": 16,
+  "new_count": 3,
   "sources": [
     "Himalayas",
     "Remotive"
   ],
   "jobs": [
+    {
+      "id": "02d788e1052776ae13",
+      "source": "Himalayas",
+      "title": "BEMOL SERVIÇOS FINANCEIROS | Trainee de Cobrança",
+      "company": "Bemol",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/bemol/jobs/bemol-servicos-financeiros-trainee-de-cobranca?utm_source=api",
+      "published": "2026-12-31T14:44:47+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 91,
+      "category": "Trainee",
+      "positives": [
+        "Cargo relacionado a Trainee",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: SQL, Power BI, Python, Excel, Suporte, Processos, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
     {
       "id": "e07430a65730a9f4e2",
       "source": "Himalayas",
@@ -26,6 +49,29 @@
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
         "Competências: Excel, Suporte, Processos, Dashboards",
+        "Anúncio recente"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "7aac7da1b0d1f2309d",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Júnior | Noturno (14299)",
+      "company": "Sensedia",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/sensedia/jobs/analista-de-suporte-junior-noturno-14299?utm_source=api",
+      "published": "2026-12-31T09:06:54+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 84,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Suporte, Processos, Dashboards",
         "Anúncio recente"
       ],
       "negatives": []
@@ -254,6 +300,30 @@
         "Cargo relacionado a Dados e BI",
         "Brasil explicitamente incluído",
         "Competências: SQL, Python, Excel"
+      ],
+      "negatives": [
+        "Senioridade não confirmada"
+      ]
+    },
+    {
+      "id": "bdba99f4b9fecf3798",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Técnico Pré-Vendas",
+      "company": "Datacom",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/datacom-com/jobs/analista-de-suporte-tecnico-pre-vendas?utm_source=api",
+      "published": "2026-12-31T07:26:33+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 59,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Competências: Suporte",
+        "Anúncio recente"
       ],
       "negatives": [
         "Senioridade não confirmada"

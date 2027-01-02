@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T19:45:45.261155+00:00",
-  "total": 17,
-  "new_count": 2,
+  "updated_at": "2027-01-02T18:17:10.121745+00:00",
+  "total": 16,
+  "new_count": 0,
   "sources": [
     "Himalayas",
     "Remotive"
@@ -99,29 +99,6 @@
       "negatives": []
     },
     {
-      "id": "ed2db451fa286ba3fd",
-      "source": "Himalayas",
-      "title": "Analista de Suporte Field Service Junior",
-      "company": "Grupo Tellescom",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/grupo-tellescom/jobs/analista-de-suporte-field-service-junior?utm_source=api",
-      "published": "2026-12-25T15:48:44+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 80,
-      "category": "TI e Suporte",
-      "positives": [
-        "Cargo relacionado a TI e Suporte",
-        "Brasil explicitamente incluído",
-        "Nível inicial/júnior",
-        "Competências: Excel, Suporte",
-        "Anúncio recente"
-      ],
-      "negatives": []
-    },
-    {
       "id": "134926dc1720562e46",
       "source": "Himalayas",
       "title": "Analista de Suporte JR - Validação",
@@ -162,6 +139,28 @@
         "Brasil explicitamente incluído",
         "Nível inicial/júnior",
         "Competências: Python, Suporte, Dashboards"
+      ],
+      "negatives": []
+    },
+    {
+      "id": "ed2db451fa286ba3fd",
+      "source": "Himalayas",
+      "title": "Analista de Suporte Field Service Junior",
+      "company": "Grupo Tellescom",
+      "location": "Global / remoto",
+      "url": "https://himalayas.app/companies/grupo-tellescom/jobs/analista-de-suporte-field-service-junior?utm_source=api",
+      "published": "2026-12-25T15:48:44+00:00",
+      "salary": "",
+      "remote": true,
+      "location_allowed": true,
+      "location_reason": "Brasil explicitamente incluído",
+      "score": 75,
+      "category": "TI e Suporte",
+      "positives": [
+        "Cargo relacionado a TI e Suporte",
+        "Brasil explicitamente incluído",
+        "Nível inicial/júnior",
+        "Competências: Excel, Suporte"
       ],
       "negatives": []
     },
@@ -208,30 +207,6 @@
         "Competências: SQL, Suporte, Processos"
       ],
       "negatives": []
-    },
-    {
-      "id": "64594e09cf197b36ab",
-      "source": "Himalayas",
-      "title": "Ecommerce Operations Analyst",
-      "company": "The Global Talent Co.",
-      "location": "Global / remoto",
-      "url": "https://himalayas.app/companies/the-global-talent-co/jobs/ecommerce-operations-analyst?utm_source=api",
-      "published": "2027-01-01T03:09:37+00:00",
-      "salary": "",
-      "remote": true,
-      "location_allowed": true,
-      "location_reason": "Brasil explicitamente incluído",
-      "score": 71,
-      "category": "Operações e Administração",
-      "positives": [
-        "Cargo relacionado a Operações e Administração",
-        "Brasil explicitamente incluído",
-        "Competências: SQL, Excel, Suporte, Processos",
-        "Anúncio recente"
-      ],
-      "negatives": [
-        "Senioridade não confirmada"
-      ]
     },
     {
       "id": "e67c1a49dd5643a7bf",
